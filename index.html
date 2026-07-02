@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>diary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1><strong>C</strong>hiku <strong>K</strong>i <strong>D</strong>iary</h1>
+  
+  <div id="registerPage" class="page">
+    <h2>Register</h2>
+    <input id="regUser" placeholder="Username">
+    <input id="regPass" type="password" placeholder="Password">
+    <button onclick="register()">Register</button>
+    <p>Already have an account? <br> <a href="#" onclick="showLogin()">Go to Login</a></p>
+  </div>
+
+  
+  <div id="loginPage" class="page hidden">
+    <h2>Login</h2>
+    <input id="loginUser" placeholder="Username">
+    <input id="loginPass" type="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p><a href="#" onclick="showRegister()">Go to Register</a></p>
+  </div>
+
+  
+  <div id="diaryPage" class="page hidden">
+    <h2>Diary</h2>
+    <textarea id="entryBox" placeholder="Write something..."></textarea><br>
+    <button onclick="addEntry()">Add</button>
+    <ul id="entries"></ul>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
